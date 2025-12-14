@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE resources [<!ENTITY nbsp "&#160;" translatable="false">]>
 <resources>
     <string name="app_name" translatable="false">BChat Messenger</string>
     <string name="yes" translatable="false">Yes</string>
@@ -17,14 +17,14 @@
     <string name="AlbumThumbnailView_plus" translatable="false">\+%d</string>
 
     <!-- ApplicationPreferencesActivity -->
-    <plurals name="ApplicationPreferencesActivity_messages_per_conversation">
-        <item quantity="one">%d message per conversation</item>
-        <item quantity="other">%d messages per conversation</item>
+    <plurals name="ApplicationPreferencesActivity_messages_per_conversation" translatable="false">
+        <item quantity="one" translatable="false">%d message per conversation</item>
+        <item quantity="other" translatable="false">%d messages per conversation</item>
     </plurals>
     <string name="ApplicationPreferencesActivity_delete_all_old_messages_now" translatable="false">Delete All Old Messages Now?</string>
-    <plurals name="ApplicationPreferencesActivity_this_will_immediately_trim_all_conversations_to_the_d_most_recent_messages">
-        <item quantity="one">This will immediately trim all conversations to the most recent message.</item>
-        <item quantity="other">This will immediately trim all conversations to the %d most recent messages.</item>
+    <plurals name="ApplicationPreferencesActivity_this_will_immediately_trim_all_conversations_to_the_d_most_recent_messages" translatable="false">
+        <item quantity="one" translatable="false">This will immediately trim all conversations to the most recent message.</item>
+        <item quantity="other" translatable="false">This will immediately trim all conversations to the %d most recent messages.</item>
     </plurals>
     <string name="ApplicationPreferencesActivity_delete" translatable="false">Delete</string>
     <string name="ApplicationPreferencesActivity_On" translatable="false">On</string>
@@ -107,37 +107,37 @@
     <string name="ConversationActivity_no_results" translatable="false">No results</string>
 
     <!-- ConversationAdapter -->
-    <plurals name="ConversationAdapter_n_unread_messages">
-        <item quantity="one">%d unread message</item>
-        <item quantity="other">%d unread messages</item>
+    <plurals name="ConversationAdapter_n_unread_messages" translatable="false">
+        <item quantity="one" translatable="false">%d unread message</item>
+        <item quantity="other" translatable="false">%d unread messages</item>
     </plurals>
 
     <!-- ConversationFragment -->
-    <plurals name="ConversationFragment_delete_selected_messages">
-        <item quantity="one">Delete selected message?</item>
-        <item quantity="other">Delete selected messages?</item>
+    <plurals name="ConversationFragment_delete_selected_messages" translatable="false">
+        <item quantity="one" translatable="false">Delete selected message?</item>
+        <item quantity="other" translatable="false">Delete selected messages?</item>
     </plurals>
-    <plurals name="ConversationFragment_this_will_permanently_delete_all_n_selected_messages">
-        <item quantity="one">This will permanently delete the selected message.</item>
-        <item quantity="other">This will permanently delete all %1$d selected messages.</item>
+    <plurals name="ConversationFragment_this_will_permanently_delete_all_n_selected_messages" translatable="false">
+        <item quantity="one" translatable="false">This will permanently delete the selected message.</item>
+        <item quantity="other" translatable="false">This will permanently delete all %1$d selected messages.</item>
     </plurals>
     <string name="ConversationFragment_ban_selected_user" translatable="false">Ban this user?</string>
     <string name="ConversationFragment_save_to_sd_card" translatable="false">Save to Storage?</string>
-    <plurals name="ConversationFragment_saving_n_media_to_storage_warning">
-        <item quantity="one">Saving this media to storage will allow any other apps on your device to access it.</item>
-        <item quantity="other">Saving all %1$d media to storage will allow any other apps on your device to access them.</item>
+    <plurals name="ConversationFragment_saving_n_media_to_storage_warning" translatable="false">
+        <item quantity="one" translatable="false">Saving this media to storage will allow any other apps on your device to access it.</item>
+        <item quantity="other" translatable="false">Saving all %1$d media to storage will allow any other apps on your device to access them.</item>
     </plurals>
-    <plurals name="ConversationFragment_error_while_saving_attachments_to_sd_card">
-        <item quantity="one">Error while saving attachment to storage!</item>
-        <item quantity="other">Error while saving attachments to storage!</item>
+    <plurals name="ConversationFragment_error_while_saving_attachments_to_sd_card" translatable="false">
+        <item quantity="one" translatable="false">Error while saving attachment to storage!</item>
+        <item quantity="other" translatable="false">Error while saving attachments to storage!</item>
     </plurals>
-    <plurals name="ConversationFragment_saving_n_attachments">
-        <item quantity="one">Saving attachment</item>
-        <item quantity="other">Saving %1$d attachments</item>
+    <plurals name="ConversationFragment_saving_n_attachments" translatable="false">
+        <item quantity="one" translatable="false">Saving attachment</item>
+        <item quantity="other" translatable="false">Saving %1$d attachments</item>
     </plurals>
-    <plurals name="ConversationFragment_saving_n_attachments_to_sd_card">
-        <item quantity="one">Saving attachment to storage...</item>
-        <item quantity="other">Saving %1$d attachments to storage...</item>
+    <plurals name="ConversationFragment_saving_n_attachments_to_sd_card" translatable="false">
+        <item quantity="one" translatable="false">Saving attachment to storage...</item>
+        <item quantity="other" translatable="false">Saving %1$d attachments to storage...</item>
     </plurals>
     <string name="ConversationFragment_pending" translatable="false">Pending...</string>
     <string name="ConversationFragment_push" translatable="false">Data (BChat)</string>
@@ -193,13 +193,13 @@
 
     <!-- MediaOverviewActivity -->
     <string name="MediaOverviewActivity_Media" translatable="false">Media</string>
-    <plurals name="MediaOverviewActivity_Media_delete_confirm_title">
-        <item quantity="one">Delete selected message?</item>
-        <item quantity="other">Delete selected messages?</item>
+    <plurals name="MediaOverviewActivity_Media_delete_confirm_title" translatable="false">
+        <item quantity="one" translatable="false">Delete selected message?</item>
+        <item quantity="other" translatable="false">Delete selected messages?</item>
     </plurals>
-    <plurals name="MediaOverviewActivity_Media_delete_confirm_message">
-        <item quantity="one">This will permanently delete the selected message.</item>
-        <item quantity="other">This will permanently delete all %1$d selected messages.</item>
+    <plurals name="MediaOverviewActivity_Media_delete_confirm_message" translatable="false">
+        <item quantity="one" translatable="false">This will permanently delete the selected message.</item>
+        <item quantity="other" translatable="false">This will permanently delete all %1$d selected messages.</item>
     </plurals>
     <string name="MediaOverviewActivity_Media_delete_progress_title" translatable="false">Deleting</string>
     <string name="MediaOverviewActivity_Media_delete_progress_message" translatable="false">Deleting messages...</string>
@@ -220,9 +220,9 @@
     <string name="MediaSendActivity_an_item_was_removed_because_it_exceeded_the_size_limit" translatable="false">An item was removed because it exceeded the size limit</string>
     <string name="MediaSendActivity_camera_unavailable" translatable="false">Camera unavailable.</string>
     <string name="MediaSendActivity_message_to_s" translatable="false">Message to %s</string>
-    <plurals name="MediaSendActivity_cant_share_more_than_n_items">
-        <item quantity="one">You can\'t share more than %d item.</item>
-        <item quantity="other">You can\'t share more than %d items.</item>
+    <plurals name="MediaSendActivity_cant_share_more_than_n_items" translatable="false">
+        <item quantity="one" translatable="false">You can\'t share more than %d item.</item>
+        <item quantity="other" translatable="false">You can\'t share more than %d items.</item>
     </plurals>
 
     <!-- MediaRepository -->
@@ -264,14 +264,14 @@
         Received key exchange message for invalid protocol version.
     </string>
     <string name="SmsMessageRecord_received_message_with_new_safety_number_tap_to_process" translatable="false">Received message with new safety number. Tap to process and display.</string>
-    <string name="SmsMessageRecord_secure_bchat_reset" translatable="false">You reset the secure bchat.</string>
-    <string name="SmsMessageRecord_secure_bchat_reset_s" translatable="false">%s reset the secure bchat.</string>
+    <string name="SmsMessageRecord_secure_bchat_reset" translatable="false">You reset the secure BChat.</string>
+    <string name="SmsMessageRecord_secure_bchat_reset_s" translatable="false">%s reset the secure BChat.</string>
     <string name="SmsMessageRecord_duplicate_message" translatable="false">Duplicate message.</string>
 
     <!-- ThreadRecord -->
     <string name="ThreadRecord_group_updated" translatable="false">Group updated</string>
     <string name="ThreadRecord_left_the_group" translatable="false">Left the group</string>
-    <string name="ThreadRecord_secure_bchat_reset" translatable="false">Secure bchat reset.</string>
+    <string name="ThreadRecord_secure_bchat_reset" translatable="false">Secure BChat reset.</string>
     <string name="ThreadRecord_draft" translatable="false">Draft:</string>
     <string name="ThreadRecord_called" translatable="false">You called</string>
     <string name="ThreadRecord_called_you" translatable="false">Called you</string>
@@ -296,11 +296,11 @@
 
     <!-- MessageDisplayHelper -->
     <string name="MessageDisplayHelper_bad_encrypted_message" translatable="false">Bad encrypted message</string>
-    <string name="MessageDisplayHelper_message_encrypted_for_non_existing_bchat" translatable="false">Message encrypted for non-existing bchat</string>
+    <string name="MessageDisplayHelper_message_encrypted_for_non_existing_bchat" translatable="false">Message encrypted for non-existing BChat</string>
 
     <!-- MmsMessageRecord -->
     <string name="MmsMessageRecord_bad_encrypted_mms_message" translatable="false">Bad encrypted MMS message</string>
-    <string name="MmsMessageRecord_mms_message_encrypted_for_non_existing_bchat" translatable="false">MMS message encrypted for non-existing bchat</string>
+    <string name="MmsMessageRecord_mms_message_encrypted_for_non_existing_bchat" translatable="false">MMS message encrypted for non-existing BChat</string>
 
     <!-- MuteDialog -->
     <string name="MuteDialog_mute_notifications" translatable="false">Mute notifications</string>
@@ -316,7 +316,7 @@
     <string name="MediaPreviewActivity_draft" translatable="false">Draft</string>
     <string name="MediaPreviewActivity_signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied" translatable="false">BChat needs storage access in order to save to external storage, but it has been permanently denied. Please continue to app settings, select \"Permissions\", and enable \"Storage\".</string>
     <string name="MediaPreviewActivity_unable_to_write_to_external_storage_without_permission" translatable="false">Unable to save to external storage without permissions</string>
-    <string name="conversation_activity__wait_until_attachment_has_finished_downloading">Please wait until attachment has finished downloading</string>
+    <string name="conversation_activity__wait_until_attachment_has_finished_downloading" translatable="false">Please wait until attachment has finished downloading</string>
     <string name="MediaPreviewActivity_media_delete_confirmation_title" translatable="false">Delete message?</string>
     <string name="MediaPreviewActivity_media_delete_confirmation_message" translatable="false">This will permanently delete this message.</string>
 
@@ -365,9 +365,9 @@
     <string name="SingleRecipientNotificationBuilder_new_message" translatable="false">New message</string>
 
     <!-- TransferControlView -->
-    <plurals name="TransferControlView_n_items">
-        <item quantity="one">%d Item</item>
-        <item quantity="other">%d Items</item>
+    <plurals name="TransferControlView_n_items" translatable="false">
+        <item quantity="one" translatable="false">%d Item</item>
+        <item quantity="other" translatable="false">%d Items</item>
     </plurals>
 
     <!-- VideoPlayer -->
@@ -513,9 +513,9 @@
     <string name="arrays_large_font_size" translatable="false">Large</string>
 
     <!-- plurals.xml -->
-    <plurals name="hours_ago">
-        <item quantity="one">%d hour</item>
-        <item quantity="other">%d hours</item>
+    <plurals name="hours_ago" translatable="false">
+        <item quantity="one" translatable="false">%d hour</item>
+        <item quantity="other" translatable="false">%d hours</item>
     </plurals>
 
     <!-- preferences.xml -->
@@ -577,7 +577,7 @@
     <string name="preferences_chats__font_size" translatable="false">Font Size</string>
     <string name="preferences_chat_font_small" translatable="false">Small</string>
     <string name="preferences_chat_font_medium" translatable="false">Medium</string>
-    <string name="preferences_chat_font_large" translatable="false">large</string>
+    <string name="preferences_chat_font_large" translatable="false">Large</string>
     <string name="preferences_chat_pay_as_you_chat_title" translatable="false">Pay as you chat</string>
     <string name="preferences_wallet_title" translatable="false">Wallet</string>
     <string name="preferences_start_wallet_subtitle" translatable="false">Enabling wallet will allow you to send and receive BDX</string>
@@ -1044,7 +1044,7 @@
     <string name="NotificationBarManager__cancel_call" translatable="false">Cancel call</string>
     <string name="NotificationBarManager_call_in_progress" translatable="false">Person in call</string>
     <string name="NotificationBarManager__end_call" translatable="false">End call</string>
-    <string name="WebRtcCallActivity_Bchat_Call" translatable="false">Bchat Call</string>
+    <string name="WebRtcCallActivity_Bchat_Call" translatable="false">BChat Call</string>
     <string name="WebRtcCallActivity_Reconnecting" translatable="false">Reconnecting…</string>
     <string name="conversation_context__menu_call" translatable="false">Call</string>
     <string name="ConversationActivity_call_title" translatable="false">Call Permissions Required</string>
@@ -1052,7 +1052,7 @@
     <string name="dialog_voice_video_title" translatable="false">Voice/Video Calls</string>
     <string name="dialog_voice_video_message" translatable="false">The current implementation of voice / video calls will expose your IP address to the Beldex servers and the calling / called user</string>
     <string name="CallNotificationBuilder_system_notification_title" translatable="false">Notifications</string>
-    <string name="CallNotificationBuilder_system_notification_message" translatable="false">Having notifications disabled will prevent you from receiving calls, go to Bchat notification settings?</string>
+    <string name="CallNotificationBuilder_system_notification_message" translatable="false">Having notifications disabled will prevent you from receiving calls, go to BChat notification settings?</string>
     <string name="dismiss" translatable="false">Dismiss</string>
     <string name="preferences__voice_video_calls" translatable="false">Voice and video calls</string>
     <string name="preferences__allow_access_voice_video" translatable="false">Allow access to accept voice and video calls from other users</string>
@@ -1083,7 +1083,7 @@
     <string name="node_login" translatable="false">Username (Optional)</string>
     <string name="node_name" translatable="false">Node name (Optional)</string>
     <string name="node_password" translatable="false">Password (Optional)</string>
-    <string name="clear">Clear</string>
+    <string name="clear" translatable="false">Clear</string>
     <string name="activity_node_page_title" translatable="false">Node</string>
     <string name="activity_address_book_page_title" translatable="false">Address Book</string>
     <string name="estimated_fee_description" translatable="false">%1$s priority is set as the default fee.\nGo to setting to change the transaction priority.</string>
@@ -1092,26 +1092,26 @@
     <string name="send" translatable="false">Send</string>
 
 
-    <string name="button1_large_text">1</string>
-    <string name="button2_large_text">2</string>
-    <string name="button3_large_text">3</string>
-    <string name="button4_large_text">4</string>
-    <string name="button5_large_text">5</string>
-    <string name="button6_large_text">6</string>
-    <string name="button7_large_text">7</string>
-    <string name="button8_large_text">8</string>
-    <string name="button9_large_text">9</string>
-    <string name="button11_large_text">0</string>
-    <string name="pin_code_forgot_text">Forgot?</string>
-    <string name="pin_code_step_disable">Disable %d-digit Pincode</string>
-    <string name="pin_code_step_create">Create Pin</string>
-    <string name="pin_code_step_change">Enter your current %d-digit Pincode</string>
-    <string name="pin_code_step_unlock">Enter Pin</string>
-    <string name="pin_code_step_enable_confirm">Re-Enter Pin</string>
+    <string name="button1_large_text" translatable="false">1</string>
+    <string name="button2_large_text" translatable="false">2</string>
+    <string name="button3_large_text" translatable="false">3</string>
+    <string name="button4_large_text" translatable="false">4</string>
+    <string name="button5_large_text" translatable="false">5</string>
+    <string name="button6_large_text" translatable="false">6</string>
+    <string name="button7_large_text" translatable="false">7</string>
+    <string name="button8_large_text" translatable="false">8</string>
+    <string name="button9_large_text" translatable="false">9</string>
+    <string name="button11_large_text" translatable="false">0</string>
+    <string name="pin_code_forgot_text" translatable="false">Forgot?</string>
+    <string name="pin_code_step_disable" translatable="false">Disable %d-digit Pincode</string>
+    <string name="pin_code_step_create" translatable="false">Create Pin</string>
+    <string name="pin_code_step_change" translatable="false">Enter your current %d-digit Pincode</string>
+    <string name="pin_code_step_unlock" translatable="false">Enter Pin</string>
+    <string name="pin_code_step_enable_confirm" translatable="false">Re-Enter Pin</string>
 
-    <string name="pin_code_fingerprint_text">Fingerprint</string>
-    <string name="pin_code_fingerprint_success">Fingerprint recognized</string>
-    <string name="pin_code_fingerprint_not_recognized">Fingerprint not recognized. Try again</string>
+    <string name="pin_code_fingerprint_text" translatable="false">Fingerprint</string>
+    <string name="pin_code_fingerprint_success" translatable="false">Fingerprint recognized</string>
+    <string name="pin_code_fingerprint_not_recognized" translatable="false">Fingerprint not recognized. Try again</string>
 
     <string name="tx_item_transition_name" translatable="false">tx_transition_%1$s</string>
     <string name="tx_list_amount_negative" translatable="false">%1$s</string>
@@ -1163,15 +1163,15 @@
     <string name="bad_wallet" translatable="false">Wallet does not exist!</string>
     <string name="prompt_daemon_missing" translatable="false">Node must be set!</string>
     <string name="prompt_wrong_net" translatable="false">Wallet does not match selected net</string>
-    <string name="node_testing">Testing IP: %1$s &#8230;</string>
+    <string name="node_testing" translatable="false">Testing IP: %1$s &#8230;</string>
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="node_result">Height: %1$s (v%2$d), Ping: %3$.0fms, IP: %4$s</string>
-    <string name="info_bdxto_enabled">Non-BDX payments enabled, tap for more info.</string>
-    <string name="info_ledger_enabled">Ledger enabled, tap for more info.</string>
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="node_result" translatable="false">Height: %1$s (v%2$d), Ping: %3$.0fms, IP: %4$s</string>
+    <string name="info_bdxto_enabled" translatable="false">Non-BDX payments enabled, tap for more info.</string>
+    <string name="info_ledger_enabled" translatable="false">Ledger enabled, tap for more info.</string>
     <string name="toast_default_nodes" translatable="false">Restoring already in progress…</string>
     <string name="node_wrong_net" translatable="false">Node scanning only for mainnet!</string>
-    <string name="switch_node">Switch Node</string>
+    <string name="switch_node" translatable="false">Switch Node</string>
     <string name="switch_node_alert" translatable="false"> Are you sure you want to Switch to another node? </string>
     <string name="title_activity_send_new" translatable="false">SendActivityNew</string>
 
@@ -1183,22 +1183,22 @@
     <string name="tx_pending" translatable="false">Pending</string>
     <string name="tx_status_sent" translatable="false">Sent</string>
     <string name="tx_status_received" translatable="false">Received</string>
-    <string name="send_notes_hint">Private Notes (optional)</string>
-    <string name="send_generate_paymentid_hint">Generate</string>
+    <string name="send_notes_hint" translatable="false">Private Notes (optional)</string>
+    <string name="send_generate_paymentid_hint" translatable="false">Generate</string>
     <string name="send_qr_hint" translatable="false">Scan</string>
-    <string name="send_send_label">Spend my sweet Beldex</string>
-    <string name="send_send_timed_label">Spend my sweet Beldex (%1$s)</string>
-    <string name="send_address_invalid">Not a valid address</string>
-    <string name="send_address_not_openalias">OpenAlias address not available</string>
-    <string name="send_address_openalias">OpenAlias secure &#x2714;</string>
-    <string name="send_address_resolve_openalias">Resolving OpenAlias&#8230;</string>
-    <string name="send_address_no_dnssec">OpenAlias without DNSSEC - address may be spoofed</string>
-    <string name="send_title">Send</string>
-    <string name="send_available">%1$s BDX</string>
-    <string name="send_address_title">Address</string>
-    <string name="send_amount_title">Amount</string>
-    <string name="send_confirm_title">Confirm</string>
-    <string name="send_success_title">Done</string>
+    <string name="send_send_label" translatable="false">Spend my sweet Beldex</string>
+    <string name="send_send_timed_label" translatable="false">Spend my sweet Beldex (%1$s)</string>
+    <string name="send_address_invalid" translatable="false">Not a valid address</string>
+    <string name="send_address_not_openalias" translatable="false">OpenAlias address not available</string>
+    <string name="send_address_openalias" translatable="false">OpenAlias secure &#x2714;</string>
+    <string name="send_address_resolve_openalias" translatable="false">Resolving OpenAlias&#8230;</string>
+    <string name="send_address_no_dnssec" translatable="false">OpenAlias without DNSSEC - address may be spoofed</string>
+    <string name="send_title" translatable="false">Send</string>
+    <string name="send_available" translatable="false">%1$s BDX</string>
+    <string name="send_address_title" translatable="false">Address</string>
+    <string name="send_amount_title" translatable="false">Amount</string>
+    <string name="send_confirm_title" translatable="false">Confirm</string>
+    <string name="send_success_title" translatable="false">Done</string>
     <string name="accounts_balance" translatable="false">%1$s BDX</string>
     <string name="my_wallet" translatable="false">My Wallet</string>
     <string name="status_synchronized" translatable="false">Synchronized</string>
@@ -1208,27 +1208,27 @@
     <string name="test_result_title" translatable="false">Test result :</string>
     <string name="test_result" translatable="false">Height 1,500,500 (V17),Ping: 500ms, IP: 15.222.187.192</string>
 
-    <string name="info_nodes_enabled">Node-o-matiC enabled, tap for more info.</string>
-    <string name="node_height">Last block updated: %1$s</string>
-    <string name="label_nodes">Nodes</string>
-    <string name="node_name_hint">Node Name (Optional)</string>
-    <string name="node_address_hint">Hostname</string>
-    <string name="node_port_hint">Port</string>
-    <string name="node_user_hint">Username (Optional)</string>
-    <string name="node_pass_hint">Password (Optional)</string>
-    <string name="node_host_unresolved">Cannot resolve host</string>
-    <string name="node_host_empty">We need this!</string>
-    <string name="node_port_numeric">Must be numeric</string>
-    <string name="node_port_range">Must be 1&#8211;65535</string>
-    <string name="node_fab_add">Add Node</string>
-    <string name="node_refresh_hint">Touch to refresh!</string>
-    <string name="node_result_label">Test Result:</string>
-    <string name="node_refresh_wait">Please wait for scan to finish</string>
-    <string name="node_create_hint">Touch to select or add nodes</string>
-    <string name="node_pull_hint">Add nodes manually or pull down to scan</string>
-    <string name="node_scanning">Scanning network&#8230;</string>
-    <string name="node_nobookmark">Automatically bookmarked best %1$d nodes</string>
-    <string name="label_test">Test</string><!--note: as in "Test a network connection"-->
+    <string name="info_nodes_enabled" translatable="false">Node-o-matiC enabled, tap for more info.</string>
+    <string name="node_height" translatable="false">Last block updated: %1$s</string>
+    <string name="label_nodes" translatable="false">Nodes</string>
+    <string name="node_name_hint" translatable="false">Node Name (Optional)</string>
+    <string name="node_address_hint" translatable="false">Hostname</string>
+    <string name="node_port_hint" translatable="false">Port</string>
+    <string name="node_user_hint" translatable="false">Username (Optional)</string>
+    <string name="node_pass_hint" translatable="false">Password (Optional)</string>
+    <string name="node_host_unresolved" translatable="false">Cannot resolve host</string>
+    <string name="node_host_empty" translatable="false">We need this!</string>
+    <string name="node_port_numeric" translatable="false">Must be numeric</string>
+    <string name="node_port_range" translatable="false">Must be 1&#8211;65535</string>
+    <string name="node_fab_add" translatable="false">Add Node</string>
+    <string name="node_refresh_hint" translatable="false">Touch to refresh!</string>
+    <string name="node_result_label" translatable="false">Test Result:</string>
+    <string name="node_refresh_wait" translatable="false">Please wait for scan to finish</string>
+    <string name="node_create_hint" translatable="false">Touch to select or add nodes</string>
+    <string name="node_pull_hint" translatable="false">Add nodes manually or pull down to scan</string>
+    <string name="node_scanning" translatable="false">Scanning network&#8230;</string>
+    <string name="node_nobookmark" translatable="false">Automatically bookmarked best %1$d nodes</string>
+    <string name="label_test" translatable="false">Test</string><!--note: as in "Test a network connection"-->
     <string name="wallet_info_important_subTitle" translatable="false">Info about <font color='#128D15'>Wallet Password</font> generation</string>
     <string name="wallet_info_important_description" translatable="false">To access your wallet, you will first need to generate a wallet password.
 Your wallet password can be used to access your wallet within BChat and authenticate your transactions.</string>
@@ -1291,7 +1291,7 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="add_node_connection_error" translatable="false">Connection error</string>
     <string name="exit" translatable="false">Exit</string>
     <string name="app_exit_alert" translatable="false">Are you sure you want to exit the wallet?</string>
-    <string name="transaction_send_title">Transaction Initiated Successfully</string>
+    <string name="transaction_send_title" translatable="false">Transaction Initiated Successfully</string>
     <string name="dialog_block_height_title" translatable="false">Enter the block height or date at which you created the wallet.</string>
     <string name="block_height" translatable="false"> Block Height</string>
     <string name="block_height_info" translatable="false">Blockheight is the block number in a blockchain at a given time. Enter the block height at which you created the wallet for fast synchronization.</string>
@@ -1303,7 +1303,7 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="change_pin_confirmation_message" translatable="false">New pin and old pin can\'t be same, Please enter a different pin</string>
     <string name="failed_connected_to_the_node" translatable="false">Failed to connect to the node</string>
     <string name="reconnecting" translatable="false">Reconnecting...</string>
-    <string name="switching_node">Switching Node… Once its finished please reopen the wallet!</string>
+    <string name="switching_node" translatable="false">Switching Node… Once its finished please reopen the wallet!</string>
     <string name="no_copied_seed" translatable="false">Make sure you have copied the seed!</string>
     <string name="your_pin_has_been_set_up_successfully" translatable="false">Your PIN has been set up successfully!</string>
     <string name="sync_info" translatable="false">Sync Info</string>
@@ -1337,12 +1337,12 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="message_requests_decline_messages" translatable="false">Are you sure you want to decline this message request?</string>
     <string name="message_requests_block_message" translatable="false">Are you sure you want to block this request?</string>
 
-    <string name="Unblock_dialog__title_single">Unblock %s</string>
-    <string name="Unblock_dialog__title_multiple">Unblock Users</string>
-    <string name="Unblock_dialog__message">Are you sure you want to unblock %s?</string>
-    <plurals name="Unblock_dialog__message_multiple_overflow">
-        <item quantity="one">and %d other</item>
-        <item quantity="other">and %d others</item>
+    <string name="Unblock_dialog__title_single" translatable="false">Unblock %s</string>
+    <string name="Unblock_dialog__title_multiple" translatable="false">Unblock Users</string>
+    <string name="Unblock_dialog__message" translatable="false">Are you sure you want to unblock %s?</string>
+    <plurals name="Unblock_dialog__message_multiple_overflow" translatable="false">
+        <item quantity="one" translatable="false">and %d other</item>
+        <item quantity="other" translatable="false">and %d others</item>
     </plurals>
     <string name="unblock_selected" translatable="false">Unblock selected</string>
     <string name="call_alert" translatable="false">You\'re already on call</string>
@@ -1389,8 +1389,8 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="record_voice_restriction" translatable="false">Can\'t record voice messages during a BChat call.</string>
     <string name="failed_to_connect" translatable="false">Failed to Connect</string>
     <string name="invalid_qr_code" translatable="false">Invalid QR Code</string>
-    <string name="invitation_msg">Hey, I\'ve been using BChat to chat securely and confidentially. Come join me! Download it at https://play.google.com/store/apps/details?id=io.beldex.bchat. My Chat ID is %s !</string>
-    <string name="id_format">ID: %s</string>
+    <string name="invitation_msg" translatable="false">Hey, I\'ve been using BChat to chat securely and confidentially. Come join me! Download it at https://play.google.com/store/apps/details?id=io.beldex.bchat. My Chat ID is %s !</string>
+    <string name="id_format" translatable="false">ID: %s</string>
     <string name="bchat" translatable="false">Chats</string>
     <string name="activity_settings_profile_picture" translatable="false">Profile Picture</string>
     <string name="activity_settings_upload" translatable="false">Upload</string>
@@ -1420,7 +1420,7 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="dialog_clear_all_data_clear_device_and_network_title" translatable="false">Delete entire account</string>
     <string name="dialog_clear_all_data_clear_device_only_subtitle" translatable="false">Clear only in device</string>
     <string name="dialog_clear_all_data_clear_device_and_network_subtitle" translatable="false">Delete account from Network</string>
-    <string name="back">Back</string>
+    <string name="back" translatable="false">Back</string>
     <string name="restore_from_block_height_hint" translatable="false">Enter Block height to Restore</string>
     <string name="restore_from_date_hint" translatable="false">Select Date</string>
     <string name="restore_from_height_title" translatable="false">Pick a restore height</string>
@@ -1428,58 +1428,58 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="display_name" translatable="false">Display Name</string>
     <string name="enter_name" translatable="false">Enter name</string>
     <string name="copied" translatable="false">Copied!</string>
-    <string name="my_account">My Account</string>
-    <string name="clear_only_in_device">Clear only in device</string>
-    <string name="delete_entire_account">Delete Entire Account</string>
-    <string name="delete_account_from_network">Delete account from network</string>
-    <string name="enter_your_pin">Enter your PIN</string>
-    <string name="enter_old_pin">Enter Old PIN</string>
-    <string name="enter_new_pin">Enter New PIN</string>
-    <string name="re_enter_your_pin">Re-Enter your PIN</string>
-    <string name="incorrect_password_entered">Incorrect password entered</string>
-    <string name="old_new_password_same">New password should not be same as old password.</string>
-    <string name="password_does_not_match">Password does not match.</string>
-    <string name="screen_inactivity_timeout">Screen Inactivity Timeout</string>
-    <string name="title_activity_join_public_new_chat_screen">JoinPublicNewChatScreen</string>
-    <string name="title_activity_create_secret_group_screen">CreateSecretGroupScreen</string>
-    <string name="title_activity_create_new_private_chat_screen">CreateNewPrivateChatScreen</string>
-    <string name="title_activity_start_wallet_info_screen">StartWalletInfoScreen</string>
-    <string name="about">About</string>
-    <string name="recovery_seed">Recovery Seed</string>
-    <string name="create_password">Create Password</string>
-    <string name="verify_pin">Verify PIN</string>
-    <string name="enter_your_4_digit_bchat_pin">Enter your 4 digit BChat PIN</string>
-    <string name="no_pending_requests">No Pending message Requests!</string>
-    <string name="create_secret_group">Create Secret Group</string>
-    <string name="enter_group_name">Enter Secret Group name</string>
-    <string name="search_contact">Search Contact</string>
-    <string name="search">Search</string>
-    <string name="message_request">Message Request</string>
-    <string name="block_or_delete_request">Do you want to block or just delete this user?</string>
-    <string name="or_join">Or Join</string>
-    <string name="let_s_bchat">Let\'s BChat</string>
-    <string name="your_chat_id">Your Chat ID</string>
-    <string name="enter_chat_id">Enter Chat ID or BNS Name</string>
-    <string name="restore_account">Restore Account</string>
-    <string name="hello">Hello,</string>
-    <string name="we_are_thrilled">We\'re thrilled to have you on board!</string>
-    <string name="restore_seed">Restore Seed</string>
-    <string name="restore_from_seed">Restore from Seed</string>
-    <string name="restore">Restore</string>
-    <string name="pincode_created">Password created successfully.</string>
-    <string name="pincode_changed">Password changed successfully.</string>
-    <string name="copy_and_save_the_seed_to_continue">Copy and save the seed to continue</string>
-    <string name="register">Register</string>
-    <string name="copy_your_recovery_seed">Copy your Recovery Seed and keep it safe.</string>
-    <string name="copy_seed">Copy Seed</string>
-    <string name="menu">Menu</string>
-    <string name="version_name">BChat v%s</string>
-    <string name="dialog_title_send_failed">Create Transaction Error</string>
-    <string name="title_for_beldex_address_or_name">Beldex address or BNS name</string>
-    <string name="hint_for_enter_beldex_address_or_name">Enter Address or BNS name</string>
-    <string name="description_for_paste_icon">This allows user to paste their seed from clipboard</string>
-    <string name="transaction_progress_attention"> Please don\'t close this window or attend calls or navigate to another app until the transaction gets initiated</string>
-    <string name="select_date_range">Select Date Range</string>
+    <string name="my_account" translatable="false">My Account</string>
+    <string name="clear_only_in_device" translatable="false">Clear only in device</string>
+    <string name="delete_entire_account" translatable="false">Delete Entire Account</string>
+    <string name="delete_account_from_network" translatable="false">Delete account from network</string>
+    <string name="enter_your_pin" translatable="false">Enter your PIN</string>
+    <string name="enter_old_pin" translatable="false">Enter Old PIN</string>
+    <string name="enter_new_pin" translatable="false">Enter New PIN</string>
+    <string name="re_enter_your_pin" translatable="false">Re-Enter your PIN</string>
+    <string name="incorrect_password_entered" translatable="false">Incorrect password entered</string>
+    <string name="old_new_password_same" translatable="false">New password should not be same as old password.</string>
+    <string name="password_does_not_match" translatable="false">Password does not match.</string>
+    <string name="screen_inactivity_timeout" translatable="false">Screen Inactivity Timeout</string>
+    <string name="title_activity_join_public_new_chat_screen" translatable="false">JoinPublicNewChatScreen</string>
+    <string name="title_activity_create_secret_group_screen" translatable="false">CreateSecretGroupScreen</string>
+    <string name="title_activity_create_new_private_chat_screen" translatable="false">CreateNewPrivateChatScreen</string>
+    <string name="title_activity_start_wallet_info_screen" translatable="false">StartWalletInfoScreen</string>
+    <string name="about" translatable="false">About</string>
+    <string name="recovery_seed" translatable="false">Recovery Seed</string>
+    <string name="create_password" translatable="false">Create Password</string>
+    <string name="verify_pin" translatable="false">Verify PIN</string>
+    <string name="enter_your_4_digit_bchat_pin" translatable="false">Enter your 4 digit BChat PIN</string>
+    <string name="no_pending_requests" translatable="false">No Pending message Requests!</string>
+    <string name="create_secret_group" translatable="false">Create Secret Group</string>
+    <string name="enter_group_name" translatable="false">Enter Secret Group name</string>
+    <string name="search_contact" translatable="false">Search Contact</string>
+    <string name="search" translatable="false">Search</string>
+    <string name="message_request" translatable="false">Message Request</string>
+    <string name="block_or_delete_request" translatable="false">Do you want to block or just delete this user?</string>
+    <string name="or_join" translatable="false">Or Join</string>
+    <string name="let_s_bchat" translatable="false">Let\'s BChat</string>
+    <string name="your_chat_id" translatable="false">Your Chat ID</string>
+    <string name="enter_chat_id" translatable="false">Enter Chat ID or BNS Name</string>
+    <string name="restore_account" translatable="false">Restore Account</string>
+    <string name="hello" translatable="false">Hello,</string>
+    <string name="we_are_thrilled" translatable="false">We\'re thrilled to have you on board!</string>
+    <string name="restore_seed" translatable="false">Restore Seed</string>
+    <string name="restore_from_seed" translatable="false">Restore from Seed</string>
+    <string name="restore" translatable="false">Restore</string>
+    <string name="pincode_created" translatable="false">Password created successfully.</string>
+    <string name="pincode_changed" translatable="false">Password changed successfully.</string>
+    <string name="copy_and_save_the_seed_to_continue" translatable="false">Copy and save the seed to continue</string>
+    <string name="register" translatable="false">Register</string>
+    <string name="copy_your_recovery_seed" translatable="false">Copy your Recovery Seed and keep it safe.</string>
+    <string name="copy_seed" translatable="false">Copy Seed</string>
+    <string name="menu" translatable="false">Menu</string>
+    <string name="version_name" translatable="false">BChat v%s</string>
+    <string name="dialog_title_send_failed" translatable="false">Create Transaction Error</string>
+    <string name="title_for_beldex_address_or_name" translatable="false">Beldex address or BNS name</string>
+    <string name="hint_for_enter_beldex_address_or_name" translatable="false">Enter Address or BNS name</string>
+    <string name="description_for_paste_icon" translatable="false">This allows user to paste their seed from clipboard</string>
+    <string name="transaction_progress_attention" translatable="false"> Please don\'t close this window or attend calls or navigate to another app until the transaction gets initiated</string>
+    <string name="select_date_range" translatable="false">Select Date Range</string>
     <string name ="wallet_settings" translatable="false">Wallet settings</string>
     <string name="transactions" translatable="false">Transactions</string>
     <string name="transaction_filter" translatable="false">Transaction Filter</string>
@@ -1493,24 +1493,24 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="by_date" translatable="false">By date</string>
     <string name="no_addresses" translatable="false">No Addresses!</string>
     <string name="save_address_to_show" translatable="false">Save address to show!</string>
-    <string name="voice_call">Voice Call</string>
-    <string name="missed_voice_call">Missed Voice Call</string>
-    <string name="tap_to_callback">Tap to Callback</string>
-    <string name="enter_your_4_digit_wallet_pin">Enter your 4 digit Wallet PIN</string>
-    <string name="clear_chat">Clear Chat</string>
-    <string name="clear_chat_confirmation">Are you sure you want to clear all the chat from this contact?</string>
-    <string name="unblock_contact">Unblock Contact</string>
-    <string name="unblock_user_confirmation">Are you sure you want to Unblock this contact?</string>
-    <string name="block_user_confirmation">Are you sure you want to Block this contact?</string>
-    <string name="block_contact">Block contact</string>
-    <string name="unblock">Unblock</string>
-    <string name="blocked_user_message">You Blocked Person! Click here to Unblock.</string>
-    <string name="password_mismatch">Both passwords should be same.</string>
-    <string name="incorrect_password">Incorrect password.</string>
-    <string name="dark_mode">Dark Mode</string>
-    <string name="call_permission_required_title">Call Permission Required!</string>
-    <string name="call_permission_required_description">You can enable the <b>‘Voice and video calls\'</b> permission in the <b>Privacy Settings.</b></string>
-    <string name="wallet_setup">Wallet Setup</string>
+    <string name="voice_call" translatable="false">Voice Call</string>
+    <string name="missed_voice_call" translatable="false">Missed Voice Call</string>
+    <string name="tap_to_callback" translatable="false">Tap to Callback</string>
+    <string name="enter_your_4_digit_wallet_pin" translatable="false">Enter your 4 digit Wallet PIN</string>
+    <string name="clear_chat" translatable="false">Clear Chat</string>
+    <string name="clear_chat_confirmation" translatable="false">Are you sure you want to clear all the chat from this contact?</string>
+    <string name="unblock_contact" translatable="false">Unblock Contact</string>
+    <string name="unblock_user_confirmation" translatable="false">Are you sure you want to Unblock this contact?</string>
+    <string name="block_user_confirmation" translatable="false">Are you sure you want to Block this contact?</string>
+    <string name="block_contact" translatable="false">Block contact</string>
+    <string name="unblock" translatable="false">Unblock</string>
+    <string name="blocked_user_message" translatable="false">You Blocked Person! Click here to Unblock.</string>
+    <string name="password_mismatch" translatable="false">Both passwords should be same.</string>
+    <string name="incorrect_password" translatable="false">Incorrect password.</string>
+    <string name="dark_mode" translatable="false">Dark Mode</string>
+    <string name="call_permission_required_title" translatable="false">Call Permission Required!</string>
+    <string name="call_permission_required_description" translatable="false">You can enable the <b>‘Voice and video calls\'</b> permission in the <b>Privacy Settings.</b></string>
+    <string name="wallet_setup" translatable="false">Wallet Setup</string>
     <string name="message_status_icon_description" translatable="false">Message delivery status</string>
     <string name="delete_item" translatable="false">Delete Item?</string>
     <string name="delete_item_description" translatable="false">Are you sure you want to delete the media from device?</string>
@@ -1526,33 +1526,33 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="accept_request" translatable="false">Accept Request?</string>
     <string name="decline_request" translatable="false">Decline Request?</string>
     <string name="activity_public_chat_success_message" translatable="false">Joined %1$s Social Group Successfully</string>
-    <string name="open_url_icon_description" translatable="false">open url</string>
-    <string name="message_payment_status">Message Payment Status</string>
-    <string name="link_your_bns">Link Your BNS</string>
-    <string name="read_more_about_bns">Read more about BNS</string>
-    <string name="show_qr">Show QR</string>
-    <string name="about_bns">About BNS</string>
-    <string name="scan_qr_code">Scan QR code</string>
-    <string name="about_bns_description_4">&#8226; Unified Identity: Connect your BChat ID, Beldex Wallet Address, and BelNet ID to a single BNS name. This simplifies your interactions across the Beldex ecosystem.</string>
-    <string name="about_bns_description_5">&#8226; Ease of Use: Say goodbye to complicated alphanumeric strings. With your BNS name, messaging and transactions become straightforward and user-friendly.</string>
-    <string name="about_bns_description_6">&#8226; Badge of Trust: Link your BChat ID to your BNS name and complete the verification process to earn a BNS badge. This badge adds a layer of trust and recognition within the community.</string>
-    <string name="bns_textfield_hint">Enter BNS name</string>
-    <string name="verify">Verify</string>
-    <string name="verified">Verified</string>
-    <string name="link">Link</string>
-    <string name="invalid_bns_warning_message">Your BNS name and ID does not match.Try again</string>
-    <string name="bns_linked_successfully">BNS Linked Successfully!</string>
-    <string name="bns_verified_tag">BNS verified tag</string>
-    <string name="bns_name_changed_warning_message"><b>BNS name changed!</b>>\nRe-verify your BNS name to proceed.</string>
+    <string name="open_url_icon_description" translatable="false">open URL</string>
+    <string name="message_payment_status" translatable="false">Message Payment Status</string>
+    <string name="link_your_bns" translatable="false">Link Your BNS</string>
+    <string name="read_more_about_bns" translatable="false">Read more about BNS</string>
+    <string name="show_qr" translatable="false">Show QR</string>
+    <string name="about_bns" translatable="false">About BNS</string>
+    <string name="scan_qr_code" translatable="false">Scan QR code</string>
+    <string name="about_bns_description_4" translatable="false">&#8226; Unified Identity: Connect your BChat ID, Beldex Wallet Address, and BelNet ID to a single BNS name. This simplifies your interactions across the Beldex ecosystem.</string>
+    <string name="about_bns_description_5" translatable="false">&#8226; Ease of Use: Say goodbye to complicated alphanumeric strings. With your BNS name, messaging and transactions become straightforward and user-friendly.</string>
+    <string name="about_bns_description_6" translatable="false">&#8226; Badge of Trust: Link your BChat ID to your BNS name and complete the verification process to earn a BNS badge. This badge adds a layer of trust and recognition within the community.</string>
+    <string name="bns_textfield_hint" translatable="false">Enter BNS name</string>
+    <string name="verify" translatable="false">Verify</string>
+    <string name="verified" translatable="false">Verified</string>
+    <string name="link" translatable="false">Link</string>
+    <string name="invalid_bns_warning_message" translatable="false">Your BNS name and ID does not match.Try again</string>
+    <string name="bns_linked_successfully" translatable="false">BNS Linked Successfully!</string>
+    <string name="bns_verified_tag" translatable="false">BNS verified tag</string>
+    <string name="bns_name_changed_warning_message" translatable="false"><b>BNS name changed!</b>>\nRe-verify your BNS name to proceed.</string>
     <string name="apply_changes" translatable="false">Apply Changes</string>
-    <string name="activity_edit_closed_group_group_name_same_name_error">Please enter a different name</string>
-    <string name="edit_group_name">Edit Group Name</string>
+    <string name="activity_edit_closed_group_group_name_same_name_error" translatable="false">Please enter a different name</string>
+    <string name="edit_group_name" translatable="false">Edit Group Name</string>
     <string name="forward" translatable="false">Forward</string>
-    <string name="verify_password">Verify Password</string>
-    <string name="incorrect_pin">Incorrect PIN.</string>
-    <string name="pin_mismatch">Both PINs should be same.</string>
-    <string name="create_pin">Create PIN</string>
-    <string name="old_new_pin_same">New PIN should not be same as old PIN.</string>
+    <string name="verify_password" translatable="false">Verify Password</string>
+    <string name="incorrect_pin" translatable="false">Incorrect PIN.</string>
+    <string name="pin_mismatch" translatable="false">Both PINs should be same.</string>
+    <string name="create_pin" translatable="false">Create PIN</string>
+    <string name="old_new_pin_same" translatable="false">New PIN should not be same as old PIN.</string>
     <string name="dialog_title_full_screen_intent" translatable="false">Full Screen Notification</string>
     <string name="dialog_content_full_screen_intent" translatable="false">Allow BChat to show full screen notifications for incoming calls and other notifications when the device is locked</string>
     <string name="archive_chat" translatable="false">Archived Chats</string>
@@ -1560,15 +1560,15 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="un_archive_chat_title" translatable="false">Unarchive Chat</string>
     <string name="archive_chat_content" translatable="false">Chats will automatically Unarchived when new messages are received.</string>
     <string name="un_archive_chat" translatable="false">Un Archived Chats</string>
-    <string name="block_request">Block Request?</string>
-    <string name="delete_request">Delete Request?</string>
-    <string name="call_missed_description">Call Missed from "%1$s" because you needed to enable the ‘Voice and video calls’ permission in the privacy settings.</string>
-    <string name="mute_notification">Mute Notification</string>
-    <string name="disappearing_messages">Disappearing Messages</string>
+    <string name="block_request" translatable="false">Block Request?</string>
+    <string name="delete_request" translatable="false">Delete Request?</string>
+    <string name="call_missed_description" translatable="false">Call Missed from "%1$s" because you needed to enable the ‘Voice and video calls’ permission in the privacy settings.</string>
+    <string name="mute_notification" translatable="false">Mute Notification</string>
+    <string name="disappearing_messages" translatable="false">Disappearing Messages</string>
     <string name="Permissions_record_permission_required" translatable="false">Record Permission Required!</string>
     <string name="edit_title" translatable="false">Edit</string>
-    <string name="new_chat_screen_title">New</string>
-    <string name="message_details">Message Details</string>
+    <string name="new_chat_screen_title" translatable="false">New</string>
+    <string name="message_details" translatable="false">Message Details</string>
     <string name="wallet_synced_text" translatable="false">Wallet is fully synchronized</string>
     <string name="change_pin_title" translatable="false">Change PIN</string>
     <string name="warning_message_of_voice_recording" translatable="false">You can\'t send an audio message while you\'re on a call</string>
@@ -1578,7 +1578,7 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="gif_option" translatable="false">Gif Option</string>
     <string name="gif_dialog_title" translatable="false">Search GIFs?</string>
     <string name="gif_dialog_message" translatable="false">You will not have full metadata protection when sending GIFs.</string>
-    <string name="permissionsCameraDenied">%s needs camera access to take photos and videos, but it has been permanently denied. Tap Settings → Permissions, and turn \"Camera\" on.</string>
+    <string name="permissionsCameraDenied" translatable="false">%s needs camera access to take photos and videos, but it has been permanently denied. Tap Settings → Permissions, and turn \"Camera\" on.</string>
     <string name="ReactWithAnyEmojiBottomSheetDialogFragment__this_message" translatable="false">This Message</string>
     <string name="ReactWithAnyEmojiBottomSheetDialogFragment__recently_used" translatable="false">Recently Used</string>
     <string name="ReactWithAnyEmojiBottomSheetDialogFragment__smileys_and_people" translatable="false">Smileys &amp; People</string>
@@ -1603,8 +1603,8 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="KeyboardPagerfragment_back_to_emoji" translatable="false">Back to emoji</string>
     <string name="KeyboardPagerfragment_clear_search_entry" translatable="false">Clear search entry</string>
     <plurals name="ReactionsRecipientAdapter_other_reactors" translatable="false">
-        <item quantity="one">And %1$d other has reacted %2$s to this message</item>
-        <item quantity="other">And %1$d others have reacted %2$s to this message</item>
+        <item quantity="one" translatable="false">And %1$d other has reacted %2$s to this message</item>
+        <item quantity="other" translatable="false">And %1$d others have reacted %2$s to this message</item>
     </plurals>
 
     <string name="emojiAndSymbols" translatable="false">Emoji and Symbols</string>
@@ -1620,8 +1620,8 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="emojiReactsClearAll" translatable="false">Are you sure you want to clear all {emoji}?</string>
     <string name="emojiReactsCoolDown" translatable="false">Slow down! You\'ve sent too many emoji reacts. Try again soon</string>
     <plurals name="emojiReactsCountOthers" translatable="false">
-        <item quantity="one">And %1$d other has reacted %2$s to this message.</item>
-        <item quantity="other">And %1$d others have reacted %2$s to this message.</item>
+        <item quantity="one" translatable="false">And %1$d other has reacted %2$s to this message.</item>
+        <item quantity="other" translatable="false">And %1$d others have reacted %2$s to this message.</item>
     </plurals>
     <string name="emojiReactsHoverNameDesktop" translatable="false">{name} reacted with {emoji_name}</string>
     <string name="emojiReactsHoverNameTwoDesktop" translatable="false">{name} and {other_name} reacted with {emoji_name}</string>
@@ -1637,28 +1637,28 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="andMore" translatable="false">+{count}</string>
     <string name="tap_to_remove" translatable="false">Tap to remove</string>
     <string name="reaction" translatable="false">Reactions</string>
-    <string name="title_activity_secret_group_info_compose">SecretGroupInfoComposeActivity</string>
+    <string name="title_activity_secret_group_info_compose" translatable="false">SecretGroupInfoComposeActivity</string>
 
-    <plurals name="deleteMessageDeleted">
-        <item quantity="one">Message deleted</item>
-        <item quantity="other">Messages deleted</item>
+    <plurals name="deleteMessageDeleted" translatable="false">
+        <item quantity="one" translatable="false">Message deleted</item>
+        <item quantity="other" translatable="false">Messages deleted</item>
     </plurals>
-    <plurals name="deleteMessageConfirm">
-        <item quantity="one">Are you sure you want to delete this message?</item>
-        <item quantity="other">Are you sure you want to delete these messages?</item>
+    <plurals name="deleteMessageConfirm" translatable="false">
+        <item quantity="one" translatable="false">Are you sure you want to delete this message?</item>
+        <item quantity="other" translatable="false">Are you sure you want to delete these messages?</item>
     </plurals>
     <string name="deleteMessageDeletedGlobally" translatable="false">This message was deleted</string>
-    <plurals name="deleteMessageNoteToSelfWarning">
-        <item quantity="one">This message cannot be deleted from all your devices</item>
-        <item quantity="other">Some of the messages you have selected cannot be deleted from all your devices</item>
+    <plurals name="deleteMessageNoteToSelfWarning" translatable="false">
+        <item quantity="one" translatable="false">This message cannot be deleted from all your devices</item>
+        <item quantity="other" translatable="false">Some of the messages you have selected cannot be deleted from all your devices</item>
     </plurals>
-    <plurals name="deleteMessageWarning">
-        <item quantity="one">This message cannot be deleted for everyone</item>
-        <item quantity="other">Some of the messages you have selected cannot be deleted for everyone</item>
+    <plurals name="deleteMessageWarning" translatable="false">
+        <item quantity="one" translatable="false">This message cannot be deleted for everyone</item>
+        <item quantity="other" translatable="false">Some of the messages you have selected cannot be deleted for everyone</item>
     </plurals>
-    <plurals name="deleteMessageFailed">
-        <item quantity="one">Failed to delete message</item>
-        <item quantity="other">Failed to delete messages</item>
+    <plurals name="deleteMessageFailed" translatable="false">
+        <item quantity="one" translatable="false">Failed to delete message</item>
+        <item quantity="other" translatable="false">Failed to delete messages</item>
     </plurals>
     <string name="displayNameVisible" translatable="false">Your Display Name is visible to users, groups and communities you interact with.</string>
     <string name="errorUnknown" translatable="false">An unknown error occurred.</string>
@@ -1680,5 +1680,5 @@ Your wallet password can be used to access your wallet within BChat and authenti
     <string name="members_option_message" translatable="false">Message to </string>
     <string name="members_option_copy_bchat_id" translatable="false">Copy BChat ID</string>
     <string name="zero_time_durationMs" translatable="false">0:00</string>
-    <string name="attachmentsErrorSize" translatable="false" >Files must be less than 10MB</string>
+    <string name="attachmentsErrorSize" >Files must be less than 10MB</string>
 </resources>
